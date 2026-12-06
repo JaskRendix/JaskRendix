@@ -1,16 +1,13 @@
-## Hi there 👋
+# Giorgio (JaskRendix)
 
-<!--
-**JaskRendix/JaskRendix** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+Backend, data, and systems dev. I build pipelines, protocol clients, and automation tools for scientific, industrial, aerospace, and data-heavy workflows.
 
-Here are some ideas to get you started:
+I write Python, Rust, and C++, with Java/Spring Boot and TypeScript when needed. I like clear logic, solid architecture, and code that behaves the same on Monday morning as it did on Friday night. Systems leave bread crumbs, I follow them.
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+## What I'm Into Right Now
+
+No rigid learning path here, I go deep on whatever weird spec, hardware, or complex domain lands in front of me. Could be sparked by Jules Verne, an odd sign on a walk, a dream, or just an old idea. If it hits that "how does this actually work?" itch, I end up down the rabbit hole building tools for it.
+
+## Contact
+
+**Status:** Down a rabbit hole... a protocol spec, a custom pipeline, or a geometry routine.
